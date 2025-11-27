@@ -1,0 +1,21 @@
+# ==== ON IGNORE TOUT SAUF LE VRAI CODE GO ====
+*
+
+# Mais on garde quand même les fichiers indispensables
+!go.mod
+!go.sum
+!*.go
+!*.mod
+!*.sum
+!README*
+!*.md
+!*.txt
+!*.yaml
+!*.yml
+!*.toml
+!*.json
+!.gitignore
+
+# Spécialement pour les TP Laby / IUT
+*.Iink
+*.link
